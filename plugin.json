@@ -1,0 +1,18 @@
+{
+  "name": "hci-spark",
+  "displayName": "HCI Spark",
+  "version": "1.0.0",
+  "description": "Global Antigravity rule plugin for HCI explorers: multimodal negative space, zero-manual end-to-end shipping, bold first-principles imagination, and wordless tangible demos.",
+  "author": {
+    "name": "Royo-Qiao",
+    "url": "https://github.com/Royo-Qiao"
+  },
+  "homepage": "https://github.com/Royo-Qiao/hci-spark",
+  "repository": "https://github.com/Royo-Qiao/hci-spark",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Rethink a file manager as a physical tabletop—build a wordless interactive prototype",
+    "Turn live microphone breath and ambient sound into a living canvas",
+    "Break the standard chat UI: invent a spatial, zero-text way to steer an AI"
+  ]
+}
